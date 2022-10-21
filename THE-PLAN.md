@@ -6,6 +6,8 @@ Users can go to our website to browse listings for things they want to buy, bid,
 
 Users can create an account in order to post their own listings. 
 
+Users should be able to edit Active listings. 
+
 Admin users can mark their listings as sold, as well as delete listings. 
  - Deleted listings won't be deleted from the database, just have a status updated to "deleted" or something. 
  - Users should be able to see their own deleted listings. 
