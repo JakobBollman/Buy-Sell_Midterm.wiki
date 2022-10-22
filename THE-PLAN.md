@@ -1,6 +1,6 @@
 Overall Road Map
 
-User Stories: 
+# User Stories: 
 
 Users can go to our website to browse listings for things they want to buy, bid, and communicate with the seller. 
 
@@ -12,7 +12,7 @@ Admin users can mark their listings as sold, as well as delete listings.
  - Deleted listings won't be deleted from the database, just have a status updated to "deleted" or something. 
  - Users should be able to see their own deleted listings. 
 
-Features:
+# Features:
 - Possibly single page, possibly multi page.
 - Comments under each item as method of communication. 
 - Maybe click to expose the full comments on a single item. 
@@ -21,7 +21,7 @@ Features:
 - Should have various filters, depending on what we sell, including "price". 
 - Users can mark something as a "favorite" and do something to list only the favorites
 
-Resources:
+# Resources:
 
 - Users (admin, browsers)
 - Listings
@@ -34,7 +34,7 @@ Resources:
 - Comments on listings
 
 
-Possible Ideas:
+# Stretch Ideas:
 
 - Profiles? 
  - Maybe we show the seller username on their listings, and you can click a seller to see all of their listings. 
