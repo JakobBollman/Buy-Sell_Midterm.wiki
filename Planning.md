@@ -18,9 +18,9 @@ As an **admin**, I want to be able to communicate with interested **users** to a
 
 
 ## Features:
-* Possibly single page, possibly multi page
+* Main functionality on single page with potential additional pages
 * Comments under each item as method of communication
-* Comments hidden until specific listing is selected
+* Comments hidden until a specific listing is selected
 * Search bar
 * Filters such as price...
 * Favourite listings separate from the rest
