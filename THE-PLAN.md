@@ -1,4 +1,4 @@
-## Core User Stories: 
+## User Stories: 
 
 As a **user**, I want to see and filter **listings** because I want to buy certain things.
 
