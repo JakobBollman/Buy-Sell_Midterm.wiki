@@ -4,6 +4,8 @@ GET ---> /listings/:id         (listing page with comments)
 GET ---> /listings/favourites  (see favourite listings, no search bar/filters)  
 POST --> /listings             (create listing - admin)  
 POST --> /listings/:id         (mark as deleted - admin)
+POST --> /listings/:id/comments         (post comment)
+
 
 ## Stretch Features
 POST --> /listings/:id   (edit listing - admin)  
